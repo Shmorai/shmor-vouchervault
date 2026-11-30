@@ -1,0 +1,88 @@
+{
+  "updated": "2026-11-30",
+  "type": "post",
+  "slug": "blog/gift-card-rules-expiry-fees-use-them",
+  "date": "2026-11-30",
+  "eyebrow": "Gift cards",
+  "title": "Gift Card Rules: Expiry, Fees and How to Use Them",
+  "description": "US gift card rules explained: the five-year expiry minimum, when fees can start, what to do with lost or old cards and how to get full value from them.",
+  "h1": "Gift card rules: expiry dates, fees and how to get full value",
+  "intro": "Gift cards are one of the most-given presents of the season, and one of the most likely to end up forgotten in a drawer. In the US, federal rules limit how quickly a gift card can expire or lose value. Here is what the Consumer Financial Protection Bureau (CFPB) says, plus practical ways to use a card before it is lost.",
+  "cardText": "Federal US gift card rules on expiry and fees, plus tips to avoid losing value.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1513885535751-8b9238bd345a",
+    "alt": "Wrapped gift boxes",
+    "credit": "freestocks",
+    "creditUrl": "https://unsplash.com/@freestocks"
+  },
+  "keywords": [
+    "gift card rules",
+    "gift card expiration law",
+    "do gift cards expire",
+    "gift card fees",
+    "gift card inactivity fee",
+    "five year gift card law",
+    "lost gift card replacement",
+    "gift card tips",
+    "how to use a gift card",
+    "gift card terms and conditions"
+  ],
+  "sections": [
+    {
+      "h2": "Do gift cards expire?",
+      "html": "<p>In the US, the CFPB says federal law means a gift card <strong>cannot be sold that will expire in less than five years</strong>. If you find an older card with an expiry date printed on it, the CFPB advises calling the number on the card: if funds remain, the issuer must provide a new card at no cost.</p><p>The CFPB’s guide is an older post, so check the card’s own terms and your state’s rules, which can give you more protection. Rules outside the US differ, so UK and EU readers should check the voucher terms and their national consumer body.</p>"
+    },
+    {
+      "h2": "When can fees start?",
+      "html": "<p>The CFPB says gift cards cannot charge inactivity or service fees for the <strong>first 12 months</strong>. After that, fees can start to reduce the balance, so a card left untouched for more than a year may be worth less than the number printed on it. Look at the card or packaging for any fee terms.</p><p>One catch: the federal gift card rules apply to cards sold as gift cards. The CFPB notes that if a card is not sold as a gift card, such as a reloadable prepaid card, those rules do not apply and fees such as monthly service fees may apply from the start.</p>"
+    },
+    {
+      "h2": "What if a gift card is lost or stolen?",
+      "html": "<p>Treat a gift card like cash. The CFPB says replacement policies vary, some stores may not replace a lost card, and some issuers replace it only if you registered it first. Take a photo of the front and back of the card and the receipt, and note the customer service number, so you have what you need if something goes wrong.</p>"
+    },
+    {
+      "h2": "How to get full value from a gift card",
+      "html": "<ul><li><strong>Use it sooner rather than later.</strong> The CFPB recommends this because cards are easy to misplace.</li><li><strong>Check the balance at the start of a shop,</strong> so you know whether to pay the rest another way.</li><li><strong>Keep the receipt for what you buy.</strong> The CFPB notes some merchants only refund purchases back to the card.</li><li><strong>Combine with a valid promo code</strong> only when the store’s terms allow it; our <a href=\"/voucher-codes/\">voucher codes page</a> lists codes we have seen on brands’ own sites with the date we checked them.</li></ul><p>For help on returns, see our guides to <a href=\"/blog/black-friday-returns-refunds-rights/\">Black Friday returns and refund rights</a> and <a href=\"/blog/cyber-monday-2026-promo-code-checklist/\">using promo codes well on Cyber Monday</a>.</p>"
+    },
+    {
+      "h2": "Gift cards and voucher codes are not the same thing",
+      "html": "<p>A gift card holds money you or someone else has already paid. A voucher or promo code, by contrast, is a discount the brand offers on a future order, often with an expiry date, minimum spend and exclusions. That is why our code listings show the brand’s own end date and when we last checked it, while a gift card’s value is the balance on the card. Read the terms of each before you use them together, and see <a href=\"/blog/why-voucher-codes-dont-work/\">why voucher codes don’t work</a> if a code is refused at checkout.</p>"
+    },
+    {
+      "h2": "Before you buy a gift card as a present",
+      "html": "<p>The CFPB suggests giving the recipient the card’s terms and conditions and the receipt, and considering the financial health of the issuer. Buy from the retailer or a trusted seller, and be wary of anyone who asks you to pay a bill, fine or fee with gift cards: that is a scam pattern, which we cover in <a href=\"/blog/how-to-spot-fake-coupon-scams/\">how to spot fake coupon scams</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do gift cards expire in the US?",
+      "a": "Federal law says a gift card cannot be sold that will expire in less than five years, according to the CFPB. State law may add more protection, so check the card and your state rules."
+    },
+    {
+      "q": "Can a gift card lose value if I do not use it?",
+      "a": "Yes. Federal rules bar inactivity and service charges for the first 12 months, but after that fees can start to reduce the balance, according to the CFPB."
+    },
+    {
+      "q": "Can I get a lost gift card replaced?",
+      "a": "It depends on the issuer. The CFPB says some stores do not replace lost cards and some replace them only if you registered the card beforehand."
+    },
+    {
+      "q": "Do these rules apply to reloadable prepaid cards?",
+      "a": "Not necessarily. The CFPB says if a card is not sold as a gift card, the federal gift card rules do not apply, so fees can start straight away."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CFPB: Giving or receiving gift cards? Know the terms and avoid surprises",
+      "url": "https://www.consumerfinance.gov/about-us/blog/giving-or-receiving-gift-cards-know-the-terms-and-avoid-surprises/"
+    },
+    {
+      "title": "FTC: FTC has gift card tips for holiday buying",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2010/11/ftc-has-gift-card-tips-holiday-buying"
+    }
+  ],
+  "related": [
+    "voucher-codes",
+    "black-friday"
+  ]
+}
