@@ -82,7 +82,8 @@ for (const [id, s] of Object.entries(DATA.stores)) {
     ],
     sections: [
       { h2: `How to use a ${s.name} ${uk ? 'discount code' : 'promo code'}`, html: `<ol><li>Pick an offer above and tap <strong>Get code</strong>. The first time, enter your email and mobile to unlock codes, then copy it (deals and member perks need no code).</li><li>Open <a href="${s.url}" rel="nofollow noopener" target="_blank">${site}</a>, add the items you want to your ${uk ? 'basket' : 'cart'} and check they meet the offer's terms.</li><li>Paste the code into the promo or discount box at checkout and check the price drops before you pay.</li></ol>` },
-      { h2: `Tips for saving at ${s.name}`, html: `<ul>${(s.tips || []).map(t => `<li>${t}</li>`).join('')}</ul>` },
+      { h2: `Tips for saving at ${s.name}`, html: `<ul>${(s.tips || []).map(t => `<li>${t}</li>`).join('')}</ul>${s.banner ? `
+[[banner:${s.banner}]]` : ''}` },
     ],
     faqs,
     related: [cat.page, 'voucher-codes', 'blog/why-voucher-codes-dont-work'].filter(Boolean),

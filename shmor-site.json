@@ -155,6 +155,75 @@
       "expires": "2026-12-31",
       "then": "cj7711902-home-vv",
       "blurb": "AliExpress new US users: $12 off $80 with code 12NEWUSOFF."
+    },
+    "rk38733-home": {
+      "merchant": "Sam's Club",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189288&type=3&subid=0"
+    },
+    "rk38733-benefits": {
+      "merchant": "Sam's Club",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189312&type=3&subid=0"
+    },
+    "rk38733-club": {
+      "merchant": "Sam's Club",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189463&type=3&subid=0",
+      "expires": "2027-01-31",
+      "then": "rk38733-home"
+    },
+    "rk38733-plus": {
+      "merchant": "Sam's Club",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189464&type=3&subid=0",
+      "expires": "2027-01-31",
+      "then": "rk38733-home"
+    },
+    "rk38733-isb": {
+      "merchant": "Sam's Club",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.7189532&type=3&subid=0",
+      "expires": "2026-12-29",
+      "then": "rk38733-home"
+    },
+    "rk38733-b-wide": {
+      "merchant": "Sam's Club",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.2573&subid=0&type=4",
+      "banner": {
+        "src": "/assets/img/partners/rk38733-b-wide.png",
+        "width": 908,
+        "height": 153,
+        "alt": "Sam's Club"
+      }
+    },
+    "rk38733-b-sq": {
+      "merchant": "Sam's Club",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2159020.2575&subid=0&type=4",
+      "banner": {
+        "src": "/assets/img/partners/rk38733-b-sq.png",
+        "width": 596,
+        "height": 604,
+        "alt": "Sam's Club"
+      }
+    },
+    "rk45460-home": {
+      "merchant": "Oxygen Clothing",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=1068147.6&type=3&subid=0"
+    },
+    "rk45460-aff15": {
+      "merchant": "Oxygen Clothing",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=1068147.3&type=3&subid=0"
+    },
+    "rk54014-vv": {
+      "merchant": "Taobao",
+      "network": "rakuten",
+      "url": "https://click.linksynergy.com/fs-bin/click?id=6ZdIHJwdazE&offerid=2095036.18&type=3&subid=0",
+      "expires": "2026-12-16"
     }
   },
   "seo": {
