@@ -1,0 +1,88 @@
+{
+  "updated": "2026-12-02",
+  "type": "post",
+  "slug": "blog/buy-now-pay-later-promo-codes-what-to-know",
+  "date": "2026-12-02",
+  "eyebrow": "Smart checkout",
+  "title": "Buy Now Pay Later and Promo Codes: What to Know",
+  "description": "Using buy now pay later with a promo code? How UK FCA rules and US CFPB guidance treat BNPL, plus late fees, refunds and checkout checks to make first.",
+  "h1": "Buy now, pay later and promo codes: what to check before you split a payment",
+  "intro": "A promo code lowers the price, and buy now pay later (BNPL) spreads what is left. Together they make a purchase feel cheap, but BNPL is still borrowing. Since 15 July 2026 many UK BNPL agreements are regulated by the Financial Conduct Authority, and US regulators have published guidance on fees and refunds. Here is what the official sources say, and a short checklist to run through at checkout. This is general information, not financial advice, and it is accurate as of December 2026.",
+  "cardText": "What the FCA and CFPB say about BNPL, late fees and refunds, plus a checkout checklist for using it with promo codes.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1513885535751-8b9238bd345a",
+    "alt": "Wrapped gift boxes",
+    "credit": "freestocks",
+    "creditUrl": "https://unsplash.com/@freestocks"
+  },
+  "keywords": [
+    "buy now pay later",
+    "buy now pay later promo code",
+    "bnpl regulation uk",
+    "bnpl late fees",
+    "buy now pay later refund",
+    "klarna promo code",
+    "is buy now pay later safe",
+    "fca buy now pay later 2026",
+    "bnpl cfpb",
+    "pay in 3 checkout tips"
+  ],
+  "sections": [
+    {
+      "h2": "What is buy now pay later?",
+      "html": "<p>BNPL lets you pay for a purchase in instalments, often with no interest if you pay on time. The FCA calls the UK version <strong>Deferred Payment Credit</strong>. According to the FCA, it began regulating it on <strong>15 July 2026</strong>, and agreements taken out before that date stay unregulated. The FCA says an agreement is regulated if the lender and the seller are <strong>different businesses</strong>; credit offered by the same business that sells you the goods is not.</p><p>Codes and BNPL are separate things: your promo code reduces the price, and the BNPL provider only finances the remaining total. Our guide to <a href=\"/blog/how-to-find-voucher-codes-that-work/\">finding voucher codes that work</a> explains how to get the discount right first.</p>"
+    },
+    {
+      "h2": "What protections do UK shoppers get?",
+      "html": "<p>The FCA says that for regulated agreements:</p><ul><li>lenders must check whether you can afford to repay</li><li>you must be told the amount borrowed, when and how much you repay, late fees and your rights before you agree</li><li>the firm must contact you about a missed payment and give support if you struggle</li><li>Section 75 of the Consumer Credit Act may allow a refund if something goes wrong with a purchase, similar to paying by credit card</li><li>if your lender's response is unsatisfactory you can complain to the Financial Ombudsman Service</li></ul><p>You can check whether a lender is authorised on the FCA Firm Checker.</p>"
+    },
+    {
+      "h2": "BNPL fees and refunds for US shoppers",
+      "html": "<p>The Consumer Financial Protection Bureau says each BNPL lender has its own fees and policies. Many loans carry no interest, but <strong>most charge late fees</strong> if you miss a payment. If repayments are taken automatically from your bank account, your bank may charge an overdraft fee when funds fall short, and missed payments can lead to a block on future purchases, collection activity and possible credit score damage. Read each loan's terms before you agree.</p><p>The CFPB's guidance on returns says that even after you return an item you may need to keep paying the BNPL loan until the refund has been credited, so keep making scheduled payments unless the lender confirms otherwise.</p>"
+    },
+    {
+      "h2": "Checkout checklist when using a code and BNPL",
+      "html": "<ol><li><strong>Apply the code first</strong> and confirm the discounted total before choosing a payment method.</li><li>Check the code's own terms: some exclude sale items or certain payment methods, and our <a href=\"/blog/why-voucher-codes-dont-work/\">why codes don't work</a> guide covers the usual reasons.</li><li>Check <strong>every payment date and amount</strong> and whether late fees apply.</li><li>Make sure each instalment is affordable from your own budget, not just the first.</li><li>Know the retailer's return policy and how refunds reach the BNPL account. See <a href=\"/blog/black-friday-returns-refunds-rights/\">returns and refund rights</a>.</li><li>Don't take BNPL just to reach a minimum spend for a code.</li></ol>"
+    },
+    {
+      "h2": "If you're struggling to repay",
+      "html": "<p>Contact the lender first and ask what support it offers. In the UK, the FCA points people to MoneyHelper and its Debt Advice Locator for free guidance. Be wary of anyone who asks you to pay for help, and of fake offers: see our <a href=\"/blog/how-to-spot-fake-coupon-scams/\">fake coupon scams</a> guide.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is buy now pay later regulated in the UK?",
+      "a": "Since 15 July 2026 the FCA regulates Deferred Payment Credit, as it calls BNPL, where the lender and the seller are different businesses. Earlier agreements remain unregulated."
+    },
+    {
+      "q": "Can I use a promo code with buy now pay later?",
+      "a": "Usually the code is applied to the basket before payment, but it depends on the retailer's terms. Check the code's conditions on the brand's own site."
+    },
+    {
+      "q": "Does BNPL charge interest?",
+      "a": "The CFPB says many BNPL loans have no interest but most charge late fees. Terms vary by lender, so read them first."
+    },
+    {
+      "q": "Do I still pay if I return the item?",
+      "a": "The CFPB's guidance says you may need to keep paying until the refund is credited, so check your lender's rules and keep up with the payments."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FCA: Buy now pay later",
+      "url": "https://www.fca.org.uk/consumers/buy-now-pay-later"
+    },
+    {
+      "title": "CFPB: Do Buy Now, Pay Later (BNPL) loans have fees?",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/do-buy-now-pay-later-bnpl-loans-have-fees-en-2118/"
+    },
+    {
+      "title": "CFPB: Know before you buy (now, pay later) this holiday season",
+      "url": "https://www.consumerfinance.gov/about-us/blog/know-before-you-buy-now-pay-later-this-holiday-season/"
+    }
+  ],
+  "related": [
+    "voucher-codes",
+    "blog/black-friday-returns-refunds-rights"
+  ]
+}
