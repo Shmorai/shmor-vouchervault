@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-07",
+  "type": "post",
+  "slug": "blog/hidden-fees-drip-pricing-checkout",
+  "date": "2026-12-07",
+  "eyebrow": "Saving advice",
+  "title": "Hidden Fees at Checkout: Drip Pricing Rules (UK)",
+  "description": "Hidden fees added at checkout? See what UK drip pricing rules say, how to compare the real total before using a promo code, and what to do if you are misled.",
+  "h1": "Hidden fees at checkout: what UK drip pricing rules say and how to compare the real total",
+  "intro": "A promo code can take 20% off, but if booking fees, delivery or service charges only appear on the last page, the saving may be smaller than it looked. UK law now says shops must show the full price up front. This guide explains the rule, what it covers and how to compare totals so a code really saves you money.",
+  "cardText": "What UK drip pricing rules say, and a simple way to compare the final total before you apply a code.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sale_shopping_centre_2007.jpg/1920px-Sale_shopping_centre_2007.jpg",
+    "alt": "A shopping centre with large sale signs in shop windows",
+    "credit": "Gene Hunt / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sale_shopping_centre_2007.jpg"
+  },
+  "keywords": [
+    "drip pricing uk",
+    "hidden fees at checkout",
+    "drip pricing law",
+    "dmcc act drip pricing",
+    "total price including fees uk",
+    "booking fee hidden charge",
+    "promo code hidden fees",
+    "how to compare final price online",
+    "misleading price online uk",
+    "cma drip pricing rules"
+  ],
+  "sections": [
+    {
+      "h2": "What is drip pricing?",
+      "html": "<p>Drip pricing is when a business advertises a low headline price and then adds <strong>mandatory</strong> charges later in the buying process: a booking fee, a service fee, an admin charge. The Competition and Markets Authority (CMA) describes it as showing an initial price and then adding compulsory extras as you go. It matters for promo codes because a discount applies to the price you were shown, not to the charges that appear afterwards.</p>"
+    },
+    {
+      "h2": "What the law says since April 2025",
+      "html": "<p>The Digital Markets, Competition and Consumers Act 2024 bans drip pricing in the UK. The CMA’s guidance says these provisions apply to commercial practices from <strong>6 April 2025</strong>. In plain terms, when a business invites you to buy, it must state the <strong>total price including any mandatory fees, taxes and charges</strong>. If the total cannot reasonably be worked out in advance, it must explain how it will be calculated. Optional delivery or postage costs that are not in the total must also be disclosed, or the business must say they may apply.</p><p>The CMA can now fine businesses itself: its announcement says up to <strong>10% of global turnover</strong> for consumer law breaches (as of December 2026). Optional extras you choose, like gift wrapping, are different from mandatory ones.</p>"
+    },
+    {
+      "h2": "How to compare the real total before you use a code",
+      "html": "<ol><li><strong>Go to the last step before payment.</strong> You can usually reach the final total without paying. Note the total with no code.</li><li><strong>Apply the code and note the new total.</strong> The difference is your real saving. See our guide to <a href=\"/blog/can-you-stack-promo-codes/\">stacking promo codes</a> for why only one usually applies.</li><li><strong>Look at what the discount applies to.</strong> Many codes cover item prices only, not delivery or fees. Read the terms on the offer: we show these on every card, which our <a href=\"/how-we-check/\">how we check</a> page explains.</li><li><strong>Compare shops on total price,</strong> not headline price. A cheaper item with a delivery fee can cost more than a dearer one with free delivery.</li><li><strong>Check the minimum spend.</strong> Chasing a threshold to unlock a code can cost more than it saves.</li></ol>"
+    },
+    {
+      "h2": "Watch for sale pricing too",
+      "html": "<p>Hidden fees are one way a price can mislead. Another is a fake ‘was’ price. Our <a href=\"/blog/black-friday-fake-discounts-price-checks/\">guide to checking whether a Black Friday discount is real</a> covers price history checks. For after you buy, see <a href=\"/blog/black-friday-returns-refunds-rights/\">returns and refund rights</a>. When you are ready to find a code, start with codes we have checked on the brands’ own sites on our <a href=\"/voucher-codes/\">voucher codes page</a>.</p>"
+    },
+    {
+      "h2": "What to do if you think you were misled",
+      "html": "<p>Take screenshots of the first price, the basket and the final total, and keep your confirmation email. Contact the seller in writing and ask for the extra charge to be refunded. If that fails, the CMA says businesses with concerns can report to it, and consumer advice services such as Citizens Advice can explain your options. If you paid by credit or debit card, your card provider may be able to help with disputed payments. This is general information, not legal advice.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is drip pricing illegal in the UK?",
+      "a": "Yes. The Digital Markets, Competition and Consumers Act 2024 prohibits it. The CMA’s guidance says the rules apply to practices from 6 April 2025, and businesses must show the total price including mandatory fees up front."
+    },
+    {
+      "q": "Does a promo code apply to the booking fee?",
+      "a": "Only if the offer’s terms say so. Many codes apply to item prices only, so compare the final total with and without the code."
+    },
+    {
+      "q": "Can I get a refund for a fee I did not see until checkout?",
+      "a": "Ask the seller in writing first. If it will not help, you can seek advice from Citizens Advice or your card provider, and it may be a matter the CMA wants to hear about."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK (CMA): Unfair commercial practices guidance (CMA207)",
+      "url": "https://www.gov.uk/government/publications/unfair-commercial-practices-cma207/unfair-commercial-practices"
+    },
+    {
+      "title": "GOV.UK: CMA new consumer protection regime comes into force",
+      "url": "https://www.gov.uk/government/news/cma-to-boost-consumer-and-business-confidence-as-new-consumer-protection-regime-comes-into-force"
+    },
+    {
+      "title": "GOV.UK (CMA): Price transparency guidance (CMA209)",
+      "url": "https://assets.publishing.service.gov.uk/media/691b10065a253e2c40d705d9/Price_transparency_-_CMA209_.pdf"
+    }
+  ],
+  "related": [
+    "voucher-codes",
+    "blog/can-you-stack-promo-codes",
+    "blog/black-friday-fake-discounts-price-checks"
+  ]
+}
