@@ -1,0 +1,80 @@
+{
+  "updated": "2026-12-11",
+  "type": "post",
+  "slug": "blog/free-trial-subscription-rules-uk-2027",
+  "date": "2026-12-11",
+  "eyebrow": "Saving advice",
+  "title": "Free Trials and Subscriptions: UK Rules from Jan 2027",
+  "description": "New UK subscription rules start on 1 January 2027: reminder notices before free trials end, 14-day cooling-off and easier cancellation. What it means for you.",
+  "h1": "Free trials and subscription sign-up offers: what the new UK rules change from 1 January 2027",
+  "intro": "A free month, a £1 introductory price, a sign-up discount that quietly rolls into a full-price plan: these offers are everywhere around promo-code season. From 1 January 2027, new UK subscription rules force businesses to remind you before a trial turns into a paid plan and to make cancelling straightforward. Here is what the official government guidance says and the limits you should know about.",
+  "cardText": "Reminders before trials end, 14-day cooling-off and online cancellation: the new UK subscription rules.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1633526543814-9718c8922b7a",
+    "alt": "A wall calendar with red push pins",
+    "credit": "Towfiqu barbhuiya",
+    "creditUrl": "https://unsplash.com/@towfiqu999999"
+  },
+  "keywords": [
+    "free trial cancel rules uk",
+    "subscription rules 2027 uk",
+    "dmcc act subscription contracts",
+    "subscription reminder notice",
+    "free trial auto renew uk law",
+    "cooling off period subscription 14 days",
+    "cancel subscription online uk rules",
+    "introductory offer subscription renews",
+    "subscription trap uk",
+    "sign up discount subscription renews"
+  ],
+  "sections": [
+    {
+      "h2": "What changes on 1 January 2027",
+      "html": "<p>The government’s guidance on the Consumer Subscription Contracts regulations, published in December 2026, says the rules apply to subscription contracts <strong>entered into on or after 1 January 2027</strong>. They cover business-to-consumer contracts for goods, services or digital content that <strong>auto-renew</strong> and charge you unless you act to stop them. That explicitly includes <strong>free or reduced-cost periods that roll into a full or higher price</strong>.</p><p>The rules are not retrospective. The guidance says they do not apply to existing subscriptions, even when those renew after 1 January, although it encourages businesses to give equal protection as good practice.</p>"
+    },
+    {
+      "h2": "Reminders before a trial turns into a paid plan",
+      "html": "<p>Traders must send <strong>reminder notices</strong> at key points (guidance, as of December 2026):</p><ul><li>Before a free or reduced-cost <strong>concessionary period</strong> ends and the first full-price payment is due.</li><li>Roughly <strong>every six months</strong> on rolling weekly or monthly contracts.</li><li>Before a contract renews for <strong>12 months or more</strong>, including an additional earlier reminder.</li></ul><p>The notice must make its purpose obvious, for example an email whose subject line says it is an important reminder about an upcoming payment. So a free trial you forget about should now prompt a warning first, when you sign up on or after 1 January 2027.</p>"
+    },
+    {
+      "h2": "The 14-day cooling-off periods",
+      "html": "<p>You get a <strong>14-day initial cooling-off period</strong> when you enter a subscription. The guidance also creates a <strong>14-day renewal cooling-off period</strong> after a trial or discounted period ends, and after a contract renews onto a period of 12 months or longer. Within those windows you can cancel without penalty and may be entitled to a refund, with detailed rules for goods, services and digital content. Digital content and hired or perishable goods have their own restrictions, so read the terms on what you are buying.</p>"
+    },
+    {
+      "h2": "Cancelling should be as easy as signing up",
+      "html": "<p>If you can sign up online, the business must let you <strong>end the contract online</strong> and show the instructions where someone trying to cancel is likely to find them. The guidance gives examples such as a clearly labelled button in an account or app, or a simple web form, and says offering only an email address does not meet the standard of a straightforward online exit.</p><p>Treat this alongside the money-saving advice in our guide on <a href=\"/blog/are-sign-up-discounts-worth-it/\">whether sign-up discounts are worth it</a>: note the renewal date on day one, and set your own calendar alert.</p>"
+    },
+    {
+      "h2": "What the rules do not cover",
+      "html": "<p>Several contract types are <strong>excluded</strong>, including utilities (electricity, gas, water), financial products, telecommunications regulated by Ofcom (phone, mobile and broadband), residential rental, package travel and gambling contracts. Those have their own protections.</p><p>Promo codes themselves are unchanged. A code that gives you the first month cheap still needs its terms read: see <a href=\"/blog/can-you-stack-promo-codes/\">can you stack promo codes?</a> and <a href=\"/blog/buy-now-pay-later-promo-codes-what-to-know/\">buy now pay later and promo codes</a>. For how we vet offers, read <a href=\"/how-we-check/\">how we check</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When do the new UK subscription rules start?",
+      "a": "They apply to subscription contracts entered into on or after 1 January 2027, according to the government’s guidance published in December 2026."
+    },
+    {
+      "q": "Will I get a reminder before my free trial ends?",
+      "a": "For contracts entered into from 1 January 2027, traders must send a reminder notice before a free or reduced-cost trial converts into a paid period. Older subscriptions are not covered by the legal requirement."
+    },
+    {
+      "q": "Can I cancel a subscription by email only?",
+      "a": "If you signed up online, the business must offer an online way to cancel. The guidance says it does not consider an email address alone to be a straightforward online exit route."
+    },
+    {
+      "q": "Do the rules cover broadband, mobile and energy contracts?",
+      "a": "No. The guidance excludes utilities and telecommunications contracts regulated by Ofcom, which are protected by other rules."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Guidance on Consumer Subscription Contracts (Cancellation and Information) Regulations 2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf"
+    }
+  ],
+  "related": [
+    "blog/are-sign-up-discounts-worth-it",
+    "blog/can-you-stack-promo-codes"
+  ]
+}
