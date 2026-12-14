@@ -52,5 +52,29 @@
     "beauty codes"
   ],
   "cardText": "Fashion, sportswear, tech and beauty.",
-  "updated": "2026-10-16"
+  "updated": "2026-12-14",
+  "sections": [
+    {
+      "h2": "How to check a discount in any category",
+      "html": "<p>Whether you shop for fashion, sportswear, tech or beauty, the same checks apply. The UK's Competition and Markets Authority (CMA) advises comparing prices across several retailers rather than trusting a single 'was' price, and notes that paid placements can push products up price-comparison rankings. It also flags misleading countdown timers, false stock claims and misleading prices as pressure tactics, and asks shoppers to report misleading discounts to Citizens Advice.</p><ul><li><strong>Compare the final price</strong> after the code, delivery and any minimum spend.</li><li><strong>Check the code's terms</strong>: exclusions often cover sale items, certain brands or categories.</li><li><strong>Look for the end date</strong> on the brand's own site. We show when we last checked each offer, and how we do it is on our <a href=\"/how-we-check/\">how we check page</a>.</li><li><strong>Know your returns rights</strong> before buying. Our guide to <a href=\"/blog/black-friday-returns-refunds-rights/\">returns and refunds</a> explains the UK 14-day cancellation period.</li></ul>"
+    },
+    {
+      "h2": "Which category suits which kind of deal?",
+      "html": "<p>Each category page lists the stores we track and the live offers we have checked. Fashion and sportswear pages tend to feature sign-up and member perks, tech pages often cover student, military and employee programmes, and beauty pages cover gifts with purchase and brand promotions. Offers differ by region, so use the US, UK or EU switch in the header. Not every brand offers every type of deal, and we never invent a code: if no offer is shown, none has been verified.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best way to check a promo code is real?",
+      "a": "Check the brand's own website or app for the offer, read the terms and compare the final price. Our offers show when we last checked them on the brand's site, and expired offers are hidden automatically."
+    },
+    {
+      "q": "Why do some categories have fewer codes?",
+      "a": "We only list offers we have seen on a brand's own site or in its official affiliate feed. If a brand has no current verified offer, it will not appear, so counts change as offers start and end."
+    },
+    {
+      "q": "Can I use a code on sale items?",
+      "a": "It depends on the retailer's terms. Many codes exclude sale or already-discounted items, so read the exclusions on the offer card and at checkout."
+    }
+  ]
 }
